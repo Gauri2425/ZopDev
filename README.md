@@ -82,3 +82,5 @@ npx hardhat run scripts/deploy.js --network localhost
 - **Serial Tracking**: Every credit batch encodes its immutable serial range directly within the contract state.
 - **ReentrancyGuard**: Marketplace operations are guarded against reentrancy attacks.
 - **Pull-Payment Pattern**: Proceeds from credit sales are stored in `pendingWithdrawals` to prevent denial-of-service vector exploits.
+
+# ZopDev
